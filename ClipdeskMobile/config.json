@@ -1,0 +1,6 @@
+{
+  "monsterlab_campaigns_url": "https://monsterlab.io/dashboard/clips?tab=campaigns",
+  "default_campaign": "",
+  "max_recent_reels_per_account": 10,
+  "delay_between_submissions_seconds": [6, 12]
+}
